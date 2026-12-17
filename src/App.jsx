@@ -62,6 +62,7 @@ function App() {
       <button type="button" className="total-button">
         Tổng tiền: {total.toLocaleString('vi-VN')} VND
       </button>
+      <h4>28-Bùi Thị Anh Thư</h4>
     </main>
   )
 }
